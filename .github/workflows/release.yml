@@ -26,7 +26,7 @@ jobs:
           token: ${{ secrets.PAT_TOKEN }}
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
       # Everything below runs BEFORE release-flow: the tag is what triggers the
       # npm publish, so nothing gets tagged that tag.yml could not ship.
       - name: Verify NPM token is valid

@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { Component, viewChild, provideZonelessChangeDetection, signal } from '@angular/core';
+import { Component, viewChild, provideZonelessChangeDetection, signal, ChangeDetectionStrategy } from '@angular/core';
 import { RailnavContentComponent } from './railnav-content.component';
 import { RailnavContainerComponent } from './railnav-container.component';
 import { RailnavComponent } from './railnav.component';
@@ -13,6 +13,7 @@ import { RailnavComponent } from './railnav.component';
       </rail-nav-content>
     </rail-nav-container>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [RailnavContainerComponent, RailnavComponent, RailnavContentComponent]
 })
 class TestHostComponent {
@@ -124,6 +125,7 @@ describe('RailnavContentComponent', () => {
       </rail-nav-content>
     </rail-nav-container>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [RailnavContainerComponent, RailnavComponent, RailnavContentComponent]
 })
 class TestHostWithMultipleContentComponent {}
@@ -167,6 +169,7 @@ describe('RailnavContentComponent with multiple content elements', () => {
       </rail-nav-content>
     </rail-nav-container>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [RailnavContainerComponent, RailnavComponent, RailnavContentComponent]
 })
 class TestHostAutoDetectComponent {

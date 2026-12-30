@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { Component, viewChild, provideZonelessChangeDetection, signal } from '@angular/core';
+import { Component, viewChild, provideZonelessChangeDetection, signal, ChangeDetectionStrategy } from '@angular/core';
 import { RailnavComponent } from './railnav.component';
 
 describe('RailnavComponent', () => {
@@ -175,6 +175,7 @@ describe('RailnavComponent', () => {
       [hideDefaultHeader]="hideDefaultHeader()">
     </rail-nav>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [RailnavComponent]
 })
 class TestHostComponent {

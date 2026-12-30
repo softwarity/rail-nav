@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { Component, viewChild, provideZonelessChangeDetection, signal } from '@angular/core';
+import { Component, viewChild, provideZonelessChangeDetection, signal, ChangeDetectionStrategy } from '@angular/core';
 import { Router, provideRouter } from '@angular/router';
 import { RailnavComponent } from './railnav.component';
 import { RailnavItemComponent } from './railnav-item.component';
@@ -17,6 +17,7 @@ import { RailnavItemComponent } from './railnav-item.component';
       </rail-nav-item>
     </rail-nav>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [RailnavComponent, RailnavItemComponent]
 })
 class TestHostComponent {

@@ -1,4 +1,4 @@
-import { Component, ContentChild, input } from '@angular/core';
+import { Component, ContentChild, input, ChangeDetectionStrategy } from '@angular/core';
 import { MatSidenavContainer, MatDrawerContainer } from '@angular/material/sidenav';
 import { RailnavComponent } from './railnav.component';
 import { RailnavAnchors } from './railnav-anchors';
@@ -51,6 +51,7 @@ import { RailnavAnchors } from './railnav-anchors';
   host: {
     'class': 'mat-drawer-container mat-sidenav-container'
   },
+  changeDetection: ChangeDetectionStrategy.Eager,
   providers: [
     { provide: MatDrawerContainer, useExisting: RailnavContainerComponent },
     // Lets the rail's items and the content share their anchors (scroll-spy).

@@ -1,4 +1,4 @@
-import { Component, signal, effect, input, contentChild, ElementRef, Directive, computed } from '@angular/core';
+import { Component, signal, effect, input, contentChild, ElementRef, Directive, computed, ChangeDetectionStrategy } from '@angular/core';
 import { MatSidenav } from '@angular/material/sidenav';
 import { MatRippleModule } from '@angular/material/core';
 import { NgTemplateOutlet } from '@angular/common';
@@ -248,6 +248,7 @@ export class RailnavBrandingDirective {}
     '[class.expanded]': 'expanded()',
     '[class.position-end]': 'railPosition() === "end"'
   },
+  changeDetection: ChangeDetectionStrategy.Eager,
   providers: [RailnavDrawerOrchestrator]
 })
 export class RailnavComponent extends MatSidenav {

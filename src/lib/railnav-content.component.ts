@@ -1,4 +1,4 @@
-import { Component, DOCUMENT, DestroyRef, ElementRef, PLATFORM_ID, afterNextRender, booleanAttribute, computed, effect, inject, input, numberAttribute } from '@angular/core';
+import { Component, DOCUMENT, DestroyRef, ElementRef, PLATFORM_ID, afterNextRender, booleanAttribute, computed, effect, inject, input, numberAttribute, ChangeDetectionStrategy } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
 import { MatSidenavContent } from '@angular/material/sidenav';
 import { RailnavAnchors } from './railnav-anchors';
@@ -47,6 +47,7 @@ import { RailnavContainerComponent } from './railnav-container.component';
       scroll-margin-top: var(--rail-nav-scroll-offset);
     }
   `],
+  changeDetection: ChangeDetectionStrategy.Eager,
   host: {
     'class': 'mat-drawer-content mat-sidenav-content',
     '[class.position-end]': 'effectivePosition() === "end"',

@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { Component, PLATFORM_ID, provideZonelessChangeDetection, signal, viewChild } from '@angular/core';
+import { Component, PLATFORM_ID, provideZonelessChangeDetection, signal, viewChild, ChangeDetectionStrategy } from '@angular/core';
 import { RailnavComponent } from './railnav.component';
 import { RailnavContainerComponent } from './railnav-container.component';
 import { RailnavContentComponent } from './railnav-content.component';
@@ -24,6 +24,7 @@ import { RailnavItemComponent } from './railnav-item.component';
       </rail-nav-content>
     </rail-nav-container>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [RailnavContainerComponent, RailnavComponent, RailnavContentComponent, RailnavItemComponent],
 })
 class ScrollSpyHostComponent {
