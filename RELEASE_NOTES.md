@@ -2,6 +2,10 @@
 
 ## NEXT RELEASE
 
+---
+
+## 1.3.0
+
 ### Changes
 - **Built with Angular 22; Angular 21.2 is now the minimum** - The Angular 22 compiler writes `ChangeDetectionStrategy.Eager` into the package, a name that Angular 21.0 and 21.1 do not have. The components behave as before.
 
